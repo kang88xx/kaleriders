@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-11-12",
+  "reviewedAt": "2026-11-15",
   "usage": "Team coins in public/refresh-team.js. The front portrait is shown in grayscale by refresh-team.css; the back is the member's PFP. Kang's front, assets/team/kang-illustration.png, predates this record. Mascot's front was replaced on 2026-11-12.",
   "sources": [
     {
@@ -54,13 +54,13 @@
       "member": "Mascot",
       "side": "PFP",
       "localPath": "assets/team/mascot-pfp.jpg",
-      "bytes": 31799,
-      "sha256": "713c16d6ac40904b85ea1d660e5254feb39c342169a61a283c7d6348fb53bbd2",
+      "bytes": 54908,
+      "sha256": "52efd3e43ac7f1c51769c2d6b1095c7c1fcb9edea4f7738b39c18537e8e6e7f6",
       "receivedAt": "2026-11-11",
       "source": "Pasted by the owner in a Claude Code session (PNG, 400×400). The original is kept with the release evidence outside this repository.",
       "originalBytes": 318143,
       "originalSha256": "cfdb5689bd7849140e2d42837fb3622a8ee7d4f69375b80a5ff27e79e6eaa097",
-      "edit": "Resized to 320×320; JPEG quality 0.88."
+      "edit": "Resized to 320×320. On 2026-11-15 the owner asked for the PFP ground to match the page: the light grey ground (#f1f1f1) that reaches the border was replaced with the page cream #f4f3eb, leaving the character and the light areas enclosed by its outline (belly, eyes) unchanged (script kept in ../../previews/closing-characters-20261115/mascot-pfp-background.py). JPEG quality 0.95 without chroma subsampling, so the flat ground stays within one level of the page color."
     }
   ]
 }

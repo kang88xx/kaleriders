@@ -1,20 +1,9 @@
-/* Original articulated characters. Their parent flight engine owns translation. */
+/* The saucers of the closing section. Their parent flight engine owns translation; here they only rock. */
 .character-art { overflow: visible; }
 .character-art g { transform-box: fill-box; transform-origin: center; }
-.character-body { animation: character-breathe 2.8s steps(34,end) infinite; }
-.character-look { animation: character-look 7.5s steps(90,end) infinite; }
-.character-blink { animation: character-blink 5.8s steps(1,end) infinite; }
-.character-arm-left { transform-origin: right center!important; animation: character-wave 3.4s steps(41,end) infinite; }
-.character-arm-right { transform-origin: left center!important; animation: character-wave 3.8s steps(46,end) -1.2s infinite reverse; }
-.character-feet { animation: character-feet 2.8s steps(34,end) infinite; }
-.character-orbit-back,.character-orbit-front { animation: character-orbit 4.2s steps(50,end) infinite; }
-.character-coil { animation: character-coil 2.7s steps(32,end) infinite; }
-.character-star { animation: character-star 4.5s steps(54,end) infinite; }
-.character-satellite,.character-spark { animation: character-spark 3.6s steps(43,end) infinite; }
-.character-art--kalya .character-blink { animation-delay: -1.8s; }
-.character-art--mascot .character-blink { animation-delay: -3.4s; }
-.character-art--kalya .character-body { animation-delay: -.8s; }
-.character-art--mascot .character-body { animation-delay: -1.5s; }
+.character-body { animation: character-rock 4.2s steps(50,end) infinite; }
+.character-art--kalya .character-body { animation-delay: -1.6s; }
+.character-art--mascot .character-body { animation-delay: -2.9s; }
 
 /* Each ribbon is a single image: face, folded return, tail and shadow move together. */
 .floating-member { flex-direction: column; align-items: center; }
@@ -59,15 +48,7 @@
 [data-frozen="true"] .character-art g,
 [data-frozen="true"] .member-flag { animation-play-state: paused!important; }
 
-@keyframes character-breathe { 0%,100%{transform:scale(1,1)} 50%{transform:translateY(-.8px) scale(1.025,.975)} }
-@keyframes character-look { 0%,25%,85%,100%{transform:translateX(0)} 35%,65%{transform:translate(1.4px,-.4px)} 75%{transform:translateX(-.7px)} }
-@keyframes character-blink { 0%,43%,47%,100%{transform:scaleY(1)} 44%,46%{transform:scaleY(.12)} }
-@keyframes character-wave { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(10deg)} }
-@keyframes character-feet { 0%,100%{transform:rotate(-3deg)} 50%{transform:rotate(4deg) translateY(-1px)} }
-@keyframes character-orbit { 0%,100%{transform:rotate(-3deg) scaleY(.96)} 50%{transform:rotate(3deg) scaleY(1.04)} }
-@keyframes character-coil { 0%,100%{transform:scaleY(.96)} 50%{transform:scaleY(1.035)} }
-@keyframes character-star { 0%,100%{transform:rotate(-2deg)} 50%{transform:rotate(2deg)} }
-@keyframes character-spark { 0%,100%{transform:translateY(0) scale(.9)} 50%{transform:translateY(-2px) scale(1.08)} }
+@keyframes character-rock { 0%,100%{transform:rotate(-3deg) scaleY(.96)} 50%{transform:rotate(3deg) scaleY(1.04)} }
 @keyframes character-flag { 0%,100%{transform:rotate(1deg)} 50%{transform:rotate(-1deg)} }
 @media(prefers-reduced-motion:reduce) {
   .character-art g,.floating-member .member-flag { animation:none!important; }
