@@ -5,7 +5,7 @@
 .ri-intro { max-width: 370px; justify-self: end; font-size: 14px; line-height: 1.9; color: var(--muted); padding-bottom: 5px; }
 .ri-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
 .ri-layout > article { min-width: 0; padding: 34px; }
-.ri-research { background: #e9edde; display: flex; flex-direction: column; }
+.ri-research { background: #e6eddd; display: flex; flex-direction: column; }
 .ri-layout h3 { font-size: 27px; margin-top: 18px; line-height: 1.4; }
 .ri-research-intro { color: var(--muted); font-size: 14px; margin-top: 12px; max-width: 280px; }
 .ri-research-list { padding: 0; margin: 27px 0; list-style: none; }
@@ -24,7 +24,7 @@
 .ri-periods { display: flex; border: 1px solid var(--line); border-radius: 24px; padding: 3px; flex-shrink: 0; }
 .ri-periods button { min-width: 44px; min-height: 44px; border-radius: 22px; padding: 5px 12px; font-size: 12px; }
 .ri-periods button[aria-pressed="true"] { color: var(--paper); background: var(--blue); }
-.ri-periods button:hover:not([aria-pressed="true"]) { background: #254ad80b; }
+.ri-periods button:hover:not([aria-pressed="true"]) { background: #013dd60b; }
 .ri-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; border-block: 1px solid var(--line); padding: 21px 0; }
 .ri-metrics > div { min-width: 0; padding-left: 18px; border-left: 1px solid var(--line); }
 .ri-metrics > div:first-child { border-left: 0; padding-left: 0; }
@@ -37,7 +37,7 @@
 .ri-chart figcaption { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; }
 .ri-chart figcaption > span:last-child { color: var(--muted); font-size: 12px; }
 .ri-chart > svg { width: 100%; height: auto; display: block; overflow: visible; }
-.ri-gridline { stroke: #254ad825; stroke-width: 1; stroke-dasharray: 3 5; }
+.ri-gridline { stroke: #013dd625; stroke-width: 1; stroke-dasharray: 3 5; }
 .ri-axis { fill: var(--muted); font: 12px var(--sans); }
 .ri-chart-fill { fill: var(--lime); opacity: .55; }
 .ri-chart-line { fill: none; stroke: var(--blue); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }

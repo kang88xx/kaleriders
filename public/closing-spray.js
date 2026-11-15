@@ -4,7 +4,7 @@ import { DRONES, LOOP_SECONDS, PAINT_END, droneFrame, drawDroneFrames, stampsFor
 
 const WIDTH = 1240, HEIGHT = 290, BLEED = 80;
 const TOTAL_WIDTH = WIDTH + BLEED * 2, TOTAL_HEIGHT = HEIGHT + BLEED * 2;
-const BLUE = '#254ad8';
+const BLUE = '#013dd6';
 const clamp = value => Math.max(0, Math.min(1, value));
 
 // Keep the reference's reset timing, applied only to paint opacity. The user
@@ -39,7 +39,7 @@ function spriteMarkup(member) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="380" height="380" viewBox="0 0 80 80">${art}<g transform="translate(57 51) rotate(18)"><rect x="-6" y="-4" width="13" height="8" rx="2" fill="#f4f3eb" stroke="${BLUE}"/><path d="M-4-4V4M3-4V4" stroke="${BLUE}" stroke-width="3"/><rect x="6" y="-2" width="4" height="4" rx="1" fill="${BLUE}"/><path d="M3-4V-6" stroke="${BLUE}" stroke-width="3"/></g></svg>`;
 }
 
-export function createClosingSpray(scene, onReady, { beamColor = '#d8ee7a', artwork = DEFAULT_ARTWORK } = {}) {
+export function createClosingSpray(scene, onReady, { beamColor = '#c8f173', artwork = DEFAULT_ARTWORK } = {}) {
   const palette = artwork.palette;
   const motifMarkup = artwork.motif;
   const canvas = document.createElement('canvas');
@@ -55,7 +55,7 @@ export function createClosingSpray(scene, onReady, { beamColor = '#d8ee7a', artw
   const base = surface(), paint = surface();
   const nozzle = { x: (57 + 10 * Math.cos(Math.PI / 10)) / 80, y: (51 + 10 * Math.sin(Math.PI / 10)) / 80 };
   const sprites = ['kang', 'kalya'].map(() => {
-    const set = { meta: { vbW: 380, vbH: 380, nozzle, faces: 1 }, frames: [], rasters: [null], shadows: [null], shadowColor: '#bdc4e5' };
+    const set = { meta: { vbW: 380, vbH: 380, nozzle, faces: 1 }, frames: [], rasters: [null], shadows: [null], shadowColor: '#b6c1e5' };
     return { hover: set, active: set };
   });
   // Match the current wordmark's typography while normalizing each original route

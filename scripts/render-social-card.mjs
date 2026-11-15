@@ -11,7 +11,7 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 await page.goto(new URL('./social-card.html', import.meta.url).href, { waitUntil: 'networkidle' });
 await page.evaluate(() => document.fonts.ready);
-const output = fileURLToPath(new URL('../public/assets/kale-riders-social-en-v2.png', import.meta.url));
+const output = fileURLToPath(new URL('../public/assets/kale-riders-social-en-v3.png', import.meta.url));
 await page.screenshot({ path: output });
 await browser.close();
 console.log(`wrote ${output}`);

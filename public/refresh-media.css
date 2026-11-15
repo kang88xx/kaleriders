@@ -34,7 +34,7 @@
 .rm-friends-shell .rm-intro{max-width:355px}
 .rm-testimonial-feature{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:40px;background:var(--deep);color:var(--paper);padding:34px;border-radius:18px}
 .rm-testimonial-media,.rm-testimonial-copy{min-width:0}
-.rm-testimonial-video-caption{display:flex;justify-content:space-between;gap:14px;padding-top:12px;color:#e0e5fa;font-size:10px;line-height:1.6}
+.rm-testimonial-video-caption{display:flex;justify-content:space-between;gap:14px;padding-top:12px;color:#dbe3fa;font-size:10px;line-height:1.6}
 .rm-testimonial-copy{padding:10px 8px}
 .rm-testimonial-sample{font:600 10px/1.6 Arial,sans-serif;letter-spacing:.1em;color:var(--muted);margin:0 0 18px}
 .rm-testimonial-feature .rm-testimonial-sample{color:var(--lime)}
@@ -44,7 +44,7 @@
 .rm-testimonial-avatar{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--blue);font:500 19px/1 Arial,sans-serif}
 .rm-testimonial-name{font-size:13px;font-weight:600;line-height:1.5}
 .rm-testimonial-role{font-size:11px;line-height:1.65;color:var(--muted);margin-top:3px}
-.rm-testimonial-feature .rm-testimonial-role{color:#e0e5fa}
+.rm-testimonial-feature .rm-testimonial-role{color:#dbe3fa}
 .rm-testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;padding:28px 0;border:1px solid var(--line);border-radius:18px;background:#faf9f3}
 .rm-testimonial-card{display:flex;flex-direction:column;min-width:0;padding:0 28px}
 .rm-testimonial-card+.rm-testimonial-card{border-left:1px solid var(--line)}
@@ -61,7 +61,7 @@
 .rm-video-launch:hover .rm-play-icon{background:var(--lime);border-color:var(--lime)}
 .rm-play-error{position:absolute;z-index:3;bottom:10px;left:10px;right:10px;background:var(--paper);color:var(--ink);border-radius:5px;padding:10px;font-size:11px;line-height:1.5}
 .rm-play-error a{display:block;text-decoration:underline;margin-top:5px;min-height:32px;padding-top:5px}
-.rm-sample-badge{position:absolute;z-index:2;top:12px;left:12px;right:12px;width:fit-content;max-width:calc(100% - 24px);padding:4px 9px;background:var(--lime);color:#1734a4;border-radius:30px;font-size:9px;line-height:1.5;pointer-events:none}
+.rm-sample-badge{position:absolute;z-index:2;top:12px;left:12px;right:12px;width:fit-content;max-width:calc(100% - 24px);padding:4px 9px;background:var(--lime);color:#012d9e;border-radius:30px;font-size:9px;line-height:1.5;pointer-events:none}
 /* The small films are short here, so they keep only the title, clear of the play button. */
 @media(max-width:1150px){.rm-event-film:not(:first-child) .rm-film-caption{padding-bottom:12px}.rm-event-film:not(:first-child) .rm-film-caption p{display:none}}
 @media(max-width:1000px){.rm-heading{gap:24px}.rm-intro{max-width:330px;font-size:12px}.rm-event-videos{--g:14px}.rm-event-film:first-child .rm-film-caption{padding:60px 20px 16px}.rm-event-film:first-child .rm-film-caption h4{font-size:20px}.rm-play-icon{width:46px;height:46px}.rm-event-film:not(:first-child) .rm-play-icon{width:40px;height:40px}.rm-sample-badge{top:8px;left:8px;right:8px;max-width:calc(100% - 16px);font-size:8px;padding:3px 7px}.rm-testimonial-feature{gap:26px;padding:26px}.rm-testimonial-copy{padding:0}.rm-testimonial-copy h3{font-size:30px}.rm-testimonial-copy .rm-testimonial-quote{font-size:14px}.rm-testimonial-card{padding:0 20px}.rm-testimonial-card .rm-testimonial-quote{font-size:15px}.rm-testimonial-author{gap:10px}.rm-testimonial-avatar{width:40px;height:40px;flex-basis:40px}}

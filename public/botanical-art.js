@@ -1,9 +1,9 @@
 // Botanical studies for the KALE wordmark. Shapes are original vector drawings
 // informed by the brand's asymmetric, lobed leaf and branching central vein.
 // All tile geometry fits a 120 × 120 viewBox centered on the origin.
-const BLUE = '#254ad8';
+const BLUE = '#013dd6';
 const PAPER = '#f4f3eb';
-const PALETTE = ['#d8ee7a', '#b8c6f3', '#e8b58d', PAPER];
+const PALETTE = ['#c8f173', '#abc1f2', '#e8b58d', PAPER];
 const LEAF = 'currentColor';
 
 const outline = (path, fill = LEAF, width = 2.6) => `<path d="${path}" fill="${fill}" stroke="${BLUE}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;

@@ -5,7 +5,7 @@
 .case-heading .eyebrow{margin-bottom:20px}
 .case-heading h2{line-height:1.22}
 .case-intro{margin-top:22px;color:var(--muted);font-size:16px;max-width:650px}
-.case-draft-note{display:inline-block;margin-top:22px;padding:10px 14px;border-left:3px solid var(--blue);background:#254ad808;color:var(--muted);font-size:12px;line-height:1.6}
+.case-draft-note{display:inline-block;margin-top:22px;padding:10px 14px;border-left:3px solid var(--blue);background:#013dd608;color:var(--muted);font-size:12px;line-height:1.6}
 .case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 30px;align-items:start}
 .case-card{min-width:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper)}
 .case-media{min-width:0;aspect-ratio:16/10;background:var(--pale);overflow:hidden}
@@ -29,7 +29,7 @@
 .case-details{border-top:1px solid var(--line)}
 .case-details>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:58px;padding:16px 28px;cursor:pointer;list-style:none;font-size:13px}
 .case-details>summary::-webkit-details-marker{display:none}
-.case-details>summary:hover{background:#254ad807}
+.case-details>summary:hover{background:#013dd607}
 .case-detail-icon{font-size:24px;line-height:1;transition:transform .2s}
 .case-details[open] .case-detail-icon{transform:rotate(45deg)}
 .case-detail-content{padding:8px 28px 28px}

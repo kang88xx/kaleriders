@@ -1,6 +1,6 @@
 import { BOTANICAL_VARIANTS } from './botanical-art.js?v=garden-bloom-20261026';
 
-const BLUE = '#254ad8';
+const BLUE = '#013dd6';
 const PAPER = '#f4f3eb';
 const GARDEN = BOTANICAL_VARIANTS.find(variant => variant.id === 'garden');
 const PALETTE = [...GARDEN.palette];

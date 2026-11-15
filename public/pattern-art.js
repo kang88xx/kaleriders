@@ -4,7 +4,7 @@ export const DEFAULT_ARTWORK = MIXED_BOTANICAL_VARIANTS.find(artwork => artwork.
 export const PALETTE = DEFAULT_ARTWORK.palette;
 export const motif = DEFAULT_ARTWORK.motif;
 export const buildMotifs = DEFAULT_ARTWORK.buildMotifs;
-const BLUE = '#254ad8';
+const BLUE = '#013dd6';
 let artworkId = 0;
 const clamp = value => Math.max(0, Math.min(1, value));
 const smooth = value => { const t = clamp(value); return t * t * (3 - 2 * t); };

@@ -35,7 +35,8 @@ test('social previews resolve to an existing landscape image with accurate dimen
   // The image carries the logo and the headline only (owner, 2026-11-13: less text on it).
   assert.equal(metadata['og:image:alt'], 'KALE Riders — Global projects. Local connections.');
   assert.equal(metadata['twitter:image:alt'], metadata['og:image:alt']);
-  assert.match(url.pathname, /kale-riders-social-en-v2\.png$/);
+  // A new file name on 2026-11-15 (the owner's brand colors), so messengers fetch it afresh.
+  assert.match(url.pathname, /kale-riders-social-en-v3\.png$/);
   assert.deepEqual([width, height], [1200, 630]);
   assert(png.length < 300_000, `The preview image is ${png.length} bytes; some messengers skip large images`);
 });
@@ -49,10 +50,26 @@ test('the sample page shares the homepage preview', () => {
   }
 });
 
-// Messengers keep the previews they fetched before 2026-11-13, with the first image's address.
-test('the first preview image is still published', () => {
-  const png = readFileSync(new URL('../public/assets/kale-riders-social-en-v1.png', import.meta.url));
-  assert.equal(png.subarray(1, 4).toString(), 'PNG');
+// Messengers keep the previews they fetched earlier, with the address each image had then.
+test('the earlier preview images are still published', () => {
+  for (const name of ['kale-riders-social-en-v1.png', 'kale-riders-social-en-v2.png']) {
+    const png = readFileSync(new URL(`../public/assets/${name}`, import.meta.url));
+    assert.equal(png.subarray(1, 4).toString(), 'PNG', name);
+  }
+});
+
+// The owner chose the brand colors on 2026-11-15: blue #013dd6 and green #a3e816 on cream #f4f3eb.
+test('the site and the preview image source use the brand blue', () => {
+  const styles = readFileSync(new URL('../public/styles.css', import.meta.url), 'utf8');
+  assert.match(styles, /--paper:#f4f3eb;--blue:#013dd6;/);
+  // The pale lime is a light tone of the leaf green (the softer of two drafts the owner saw).
+  assert.match(styles, /--lime:#c8f173;/);
+  const card = readFileSync(new URL('../scripts/social-card.html', import.meta.url), 'utf8');
+  assert.match(card, /color: #013dd6/);
+  assert.match(card, /fill: #a3e816/);
+  for (const file of ['public/styles.css', 'public/index.html', 'scripts/social-card.html']) {
+    assert.doesNotMatch(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'), /#254ad8|#d8ee7a|#b8c6f3/i, `${file} still carries an earlier color`);
+  }
 });
 
 // The image is drawn from scripts/social-card.html by scripts/render-social-card.mjs. The owner

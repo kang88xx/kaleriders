@@ -1,6 +1,6 @@
-const BLUE = '#254ad8';
-const PALE = '#b8c6f3';
-const LIME = '#d8ee7a';
+const BLUE = '#013dd6';
+const PALE = '#abc1f2';
+const LIME = '#c8f173';
 const APRICOT = '#e8b58d';
 const PAPER = '#f4f3eb';
 

@@ -1,6 +1,6 @@
 /* Services infographic: six services side by side, their lines meeting at one team label.
    Section padding and the heading margin come from site-refinements.css. */
-#refresh-services-root { --sf-line: #ffffff59; --sf-soft: #dce1f3; min-width: 0; }
+#refresh-services-root { --sf-line: #ffffff59; --sf-soft: #d7dff3; min-width: 0; }
 
 .sf-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 8px 0 0; padding: 0; list-style: none; }
 .sf-service { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; height: 100%; padding: 10px 10px 6px; border-radius: 12px; color: var(--paper); text-align: center; }
