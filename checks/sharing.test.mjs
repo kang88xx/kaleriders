@@ -59,9 +59,10 @@ test('the earlier preview images are still published', () => {
 });
 
 // The owner chose the brand colors on 2026-11-15: blue #013dd6 and green #a3e816 on cream #f4f3eb.
+// On 2026-11-17 the owner brightened the page ground to #fcfbf9; the share image was not redrawn.
 test('the site and the preview image source use the brand blue', () => {
   const styles = readFileSync(new URL('../public/styles.css', import.meta.url), 'utf8');
-  assert.match(styles, /--paper:#f4f3eb;--blue:#013dd6;/);
+  assert.match(styles, /--paper:#fcfbf9;--blue:#013dd6;/);
   // The pale lime is a light tone of the leaf green (the softer of two drafts the owner saw).
   assert.match(styles, /--lime:#c8f173;/);
   const card = readFileSync(new URL('../scripts/social-card.html', import.meta.url), 'utf8');

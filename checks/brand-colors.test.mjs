@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url';
 
 // The owner fixed the brand colors on 2026-11-15 (docs/brand.md): blue #013dd6 and green #a3e816
 // on cream #f4f3eb, with the pale lime #c8f173 and the light blue #abc1f2 chosen from two drafts.
+// On 2026-11-17 the owner asked for a brighter page and chose the lighter of two drafts: the
+// page ground is #fcfbf9 (the share image keeps the cream it was drawn with).
 // Until then the logo, the leaf, the share image and the site each had their own blue and green.
 // These are the values that were replaced; none of them may come back in a file the site serves
 // or in the scripts that draw its images.
@@ -40,7 +42,7 @@ test('no served file or drawing script carries a retired brand color', () => {
 
 test('the color tokens and the drawn artwork use the brand colors', () => {
   const styles = readFileSync(join(root, 'public/styles.css'), 'utf8');
-  for (const token of ['--paper:#f4f3eb', '--blue:#013dd6', '--ink:#0132b1', '--deep:#0135bb', '--lime:#c8f173']) {
+  for (const token of ['--paper:#fcfbf9', '--blue:#013dd6', '--ink:#0132b1', '--deep:#0135bb', '--lime:#c8f173']) {
     assert(styles.includes(`${token};`), `styles.css should define ${token}`);
   }
   // The CRYPTO artwork, the characters and the closing spray take their colors from constants.
@@ -66,4 +68,18 @@ test('the recolored images keep their dimensions', () => {
     const bits = webp.readUInt32LE(21);
     assert.deepEqual([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1], [2172, 724], `${name}.webp`);
   }
+});
+
+// The owner brightened the page on 2026-11-17. The earlier ground and the lighter surfaces that
+// sat on it may not return to a served file; the share image source keeps the cream it was drawn
+// with, so scripts/ is not read here.
+test('no served file carries the earlier page ground', () => {
+  const earlier = /#f4f3eb|#fafaf5|#fbfaf5|#faf9f3/gi;
+  const found = textFiles(join(root, 'public')).flatMap(file => {
+    const matches = readFileSync(file, 'utf8').match(earlier) || [];
+    return matches.length ? [`${relative(root, file)}: ${matches.length}`] : [];
+  });
+  assert.deepEqual(found, []);
+  const index = readFileSync(join(root, 'public/index.html'), 'utf8');
+  assert.match(index, /<meta name="theme-color" content="#fcfbf9">/);
 });

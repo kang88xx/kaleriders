@@ -3,7 +3,7 @@ const PALE = '#abc1f2';
 const LIME = '#c8f173';
 const GREEN = '#a3e816';
 const APRICOT = '#e8b58d';
-const PAPER = '#f4f3eb';
+const PAPER = '#fcfbf9';
 
 // Small saucers that shine the closing section's light themselves. The owner chose them on
 // 2026-11-15 from several drafts (kept in ../../previews/closing-characters-20261115/); until

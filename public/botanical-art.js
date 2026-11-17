@@ -2,7 +2,7 @@
 // informed by the brand's asymmetric, lobed leaf and branching central vein.
 // All tile geometry fits a 120 × 120 viewBox centered on the origin.
 const BLUE = '#013dd6';
-const PAPER = '#f4f3eb';
+const PAPER = '#fcfbf9';
 const PALETTE = ['#c8f173', '#abc1f2', '#e8b58d', PAPER];
 const LEAF = 'currentColor';
 

@@ -15,7 +15,7 @@
 .ri-research-list h4 { font-size: 16px; font-weight: 500; line-height: 1.5; margin: 0 0 8px; letter-spacing: -.025em; }
 .ri-research-list p { font-size: 14px; line-height: 1.8; color: var(--muted); max-width: 290px; }
 .ri-handoff { margin-top: auto; padding-top: 15px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.9; }
-.ri-report { background: #fbfaf5; }
+.ri-report { background: #fefefc; }
 .ri-report-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .ri-report-top .eyebrow { font-size: 12px; }
 .ri-sample { display: inline-flex; flex-shrink: 0; font-size: 12px; padding: 3px 10px; background: var(--lime); border-radius: 30px; }
@@ -42,7 +42,7 @@
 .ri-chart-fill { fill: var(--lime); opacity: .55; }
 .ri-chart-line { fill: none; stroke: var(--blue); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 .ri-chart-dot { fill: var(--blue); }
-.ri-chart-end { fill: var(--blue); stroke: #fbfaf5; stroke-width: 2; }
+.ri-chart-end { fill: var(--blue); stroke: #fefefc; stroke-width: 2; }
 /* Since 2026-11-13 the scale's figures and the figure by the end point are mosaics as well. They
    are svg elements inside the chart, which is why the chart's own size rules say `.ri-chart > svg`. */
 .ri-axis-mosaic { color: var(--ink); opacity: .75; }

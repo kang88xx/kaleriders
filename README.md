@@ -106,6 +106,10 @@ Official setup references: [FormSubmit AJAX](https://formsubmit.co/ajax-document
 
 Reference logos in `public/assets/references/` are copied from their official sources without recoloring, cropping, or redrawing. Only their display dimensions change with the layout.
 
+## Page ground
+
+On 2026-11-17 the owner asked for a brighter page, compared two drafts (kept in `../../previews/bg-brightness-20261117/`) and chose the lighter one. The ground (`--paper`) moved from `#f4f3eb` to `#fcfbf9`; the lighter surfaces on it (the process board among them) and the ground color inside the drawn artwork moved by the same share toward white, and Mascot's PFP, whose ground is painted in the page color, was made again from the same source. Blue, green, lime and the photos are unchanged. The share image was not redrawn and keeps the earlier cream.
+
 ## Closing section saucers
 
 Under the page, two figures fly over the “Kale Riders” lettering and their light paints the flowers into it. On 2026-11-15 the owner asked for the figures to change while the light and its motion stay, looked at several drafts (kept in `../../previews/closing-characters-20261115/`: leaf and flower, helmet riders, butterflies, balloons, seeds, a whale and an ant, fireflies, a bare torch, plain shapes) and chose small saucers that shine the light themselves. `public/character-art.js` draws one saucer per member (Kang green, Kalya light blue, Mascot apricot); `public/closing-spray.js` no longer adds a hand sprayer, and the light leaves from the port under the saucer. The same day the light grey ground of Mascot's PFP became the page cream, so it sits on the page like Kang's cut-out.

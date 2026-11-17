@@ -54,13 +54,13 @@
       "member": "Mascot",
       "side": "PFP",
       "localPath": "assets/team/mascot-pfp.jpg",
-      "bytes": 54908,
-      "sha256": "52efd3e43ac7f1c51769c2d6b1095c7c1fcb9edea4f7738b39c18537e8e6e7f6",
+      "bytes": 54992,
+      "sha256": "c0193bd029b68c436079174efaec16d42a39dbafbc934b71908fcbce2f31238f",
       "receivedAt": "2026-11-11",
       "source": "Pasted by the owner in a Claude Code session (PNG, 400×400). The original is kept with the release evidence outside this repository.",
       "originalBytes": 318143,
       "originalSha256": "cfdb5689bd7849140e2d42837fb3622a8ee7d4f69375b80a5ff27e79e6eaa097",
-      "edit": "Resized to 320×320. On 2026-11-15 the owner asked for the PFP ground to match the page: the light grey ground (#f1f1f1) that reaches the border was replaced with the page cream #f4f3eb, leaving the character and the light areas enclosed by its outline (belly, eyes) unchanged (script kept in ../../previews/closing-characters-20261115/mascot-pfp-background.py). JPEG quality 0.95 without chroma subsampling, so the flat ground stays within one level of the page color."
+      "edit": "Resized to 320×320. On 2026-11-15 the owner asked for the PFP ground to match the page: the light grey ground (#f1f1f1) that reaches the border was replaced with the page cream #f4f3eb, leaving the character and the light areas enclosed by its outline (belly, eyes) unchanged (script kept in ../../previews/closing-characters-20261115/mascot-pfp-background.py). JPEG quality 0.95 without chroma subsampling, so the flat ground stays within one level of the page color. On 2026-11-17 the page ground became #fcfbf9 and the same edit was run again from the same resized source with that color (script in ../../previews/bg-brightness-20261117/mascot-pfp-background.py)."
     }
   ]
 }

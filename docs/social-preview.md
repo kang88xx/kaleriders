@@ -3,7 +3,7 @@
 - Published asset: `public/assets/kale-riders-social-en-v3.png`
 - Dimensions: 1200 × 630, opaque PNG, about 160 KB.
 - Colors: blue `#013dd6`, green `#a3e816`, cream `#f4f3eb`, the brand colors the owner chose on
-  2026-11-15 (see `brand.md`). The file name changed with the colors so messengers fetch it afresh.
+  2026-11-15 (see `brand.md`). The page ground became `#fcfbf9` on 2026-11-17; the image was not redrawn. The file name changed with the colors so messengers fetch it afresh.
 - Source: `scripts/social-card.html`, drawn with the site's own files: the logo
   (`public/assets/kale-riders-logo-transparent.png`), the leaf (`public/assets/favicon-kale-rider.png`)
   and Pretendard Variable. `node scripts/render-social-card.mjs <path to playwright-core>` writes the PNG.
