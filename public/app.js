@@ -1,5 +1,5 @@
 import { initMemberArt } from './member-art.js?v=tags-20261113';
-import { initLanguage, translate } from './i18n.js?v=english-20261113';
+import { initLanguage, translate } from './i18n.js?v=field-20261212';
 import { initInquiryForm } from './contact.js';
 import { initFaq } from './faq.js';
 import { initRouteMotion } from './route-motion.js?v=route-flow-20261108';

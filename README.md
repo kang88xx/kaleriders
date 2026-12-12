@@ -113,3 +113,18 @@ On 2026-11-17 the owner asked for a brighter page, compared two drafts (kept in 
 ## Closing section saucers
 
 Under the page, two figures fly over the “Kale Riders” lettering and their light paints the flowers into it. On 2026-11-15 the owner asked for the figures to change while the light and its motion stay, looked at several drafts (kept in `../../previews/closing-characters-20261115/`: leaf and flower, helmet riders, butterflies, balloons, seeds, a whale and an ant, fireflies, a bare torch, plain shapes) and chose small saucers that shine the light themselves. `public/character-art.js` draws one saucer per member (Kang green, Kalya light blue, Mascot apricot); `public/closing-spray.js` no longer adds a hand sprayer, and the light leaves from the port under the saucer. The same day the light grey ground of Mascot's PFP became the page cream, so it sits on the page like Kang's cut-out.
+
+## Search and AI visibility — 2026-12-12
+
+The owner asked for the site to be found as a crypto agency in search engines and in AI answers. Until then the English page never used the words "crypto", "Web3" or "agency", carried no structured data, and its services reached a reader only after the scripts ran (the copy in `index.html` is Korean and `i18n.js` switches it; crawlers that do not run scripts read Korean headings and empty service sections).
+
+- Search title `KALE Riders | Crypto & Web3 Marketing Agency in Korea` and a description that names the field, the city and the services (under 160 characters). The `og:` and `twitter:` title and description are the link preview the owner approved on 2026-11-13 and were left as they were, so the two now differ on purpose.
+- A JSON-LD block in the `<head>` (Organization with the seven service names as an offer catalog, and WebSite). It carries no social profile links yet (`sameAs`); add them when the owner supplies the accounts. It has no FAQ markup because the FAQ section is hidden, and search engines accept that markup only for text a visitor can see.
+- A `<noscript>` section at the end of `<main>`: an English summary of the same page (what the company is, the services, the five projects, the email) for readers and crawlers without scripts. `i18n.js` skips `noscript`.
+- The hero line reads "We help global crypto projects enter Korea…" (Korean source: "글로벌 크립토 프로젝트가…"). The wording was chosen so the line takes the same number of lines as before at every width from 360px to 1920px. `translations.js` keeps the earlier sentence too, for `sample.html`.
+- `public/llms.txt` describes the company and services for AI tools, and `sitemap.xml` carries `lastmod`; update that date when the page's content changes.
+- `checks/seo.test.mjs` covers all of the above; `checks/sharing.test.mjs` now checks the link preview separately from the search title.
+
+Naver Search Advisor: the owner registered the site with their Naver account on 2026-12-12, and the ownership tag (`naver-site-verification`) sits in the `<head>` under the canonical link. Naver re-reads it, so it stays.
+
+Not done here, because they need the owner's accounts or a decision: Google Search Console and Bing Webmaster Tools registration; listings and mentions on other sites; a visible FAQ; Korean pages (Korean is switched off); separate pages per service.

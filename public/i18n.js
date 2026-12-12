@@ -1,4 +1,4 @@
-import { english } from './translations.js?v=symbols-20261112';
+import { english } from './translations.js?v=field-20261212';
 
 let currentLanguage = 'en';
 

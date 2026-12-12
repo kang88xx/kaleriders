@@ -21,6 +21,8 @@ export const english = Object.freeze({
   '행사에서 시작된 연결.': 'People and projects, brought together.',
   '사례를 불러오는 중입니다. 표시되지 않으면 페이지를 새로고침해 주세요.': 'Loading event stories. Refresh the page if they don’t appear.',
 
+  // The hero line names the field (crypto) since 2026-12-12, for search; it still fits the lines the earlier one took. The earlier line stays for sample.html.
+  '글로벌 크립토 프로젝트가 한국에 뿌리내리고, 오래가는 팬 관계를 만들도록 함께합니다.': 'We help global crypto projects enter Korea and build a community that stays involved.',
   '글로벌 프로젝트가 한국에 뿌리내리고, 오래가는 팬 관계를 만들도록 함께합니다.': 'We help global projects enter Korea and build a community that stays involved.',
   '함께하는 과정': 'Our process',
   '이해에서': 'From research',

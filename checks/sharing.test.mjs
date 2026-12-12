@@ -7,16 +7,15 @@ const head = html.match(/<head>([\s\S]*?)<\/head>/)[1];
 const metadata = Object.fromEntries([...head.matchAll(/<meta (?:property|name)="([^"]+)" content="([^"]*)"/g)].map(match => [match[1], match[2]]));
 
 test('initial HTML supplies English titles and descriptions to sharing crawlers', () => {
-  const title = head.match(/<title[^>]*>([^<]+)<\/title>/)[1];
-  assert.equal(title, 'KALE Riders | Your Local Partner in Korea');
-  for (const key of ['og:title', 'twitter:title']) assert.equal(metadata[key], title);
-  for (const key of ['description', 'og:description', 'twitter:description']) {
-    assert.equal(metadata[key], metadata.description, 'Sharing descriptions match the page description');
+  // Link previews keep the title and the short description the owner approved on 2026-11-13.
+  // Since 2026-12-12 the search title and description are separate (checks/seo.test.mjs).
+  for (const key of ['og:title', 'twitter:title']) assert.equal(metadata[key], 'KALE Riders | Your Local Partner in Korea');
+  for (const key of ['og:description', 'twitter:description']) {
     // Shortened on 2026-11-13 at the owner's request: the services, without repeating the name
     // that the title already carries.
     assert.equal(metadata[key], 'KOL campaigns, community management, meetups, press and airdrops for global projects entering Korea.');
-    assert.doesNotMatch(metadata[key], /[\u3131-\u318e\uac00-\ud7a3]/);
   }
+  for (const key of ['description', 'og:description', 'twitter:description']) assert.doesNotMatch(metadata[key], /[\u3131-\u318e\uac00-\ud7a3]/);
   assert.equal(metadata['og:locale'], 'en_US');
 });
 
@@ -45,7 +44,8 @@ test('social previews resolve to an existing landscape image with accurate dimen
 test('the sample page shares the homepage preview', () => {
   const sample = readFileSync(new URL('../public/sample.html', import.meta.url), 'utf8').match(/<head>([\s\S]*?)<\/head>/)[1];
   const sampleMetadata = Object.fromEntries([...sample.matchAll(/<meta (?:property|name)="([^"]+)" content="([^"]*)"/g)].map(match => [match[1], match[2]]));
-  for (const key of ['description', 'og:title', 'og:description', 'og:image', 'og:image:type', 'og:image:width', 'og:image:height', 'og:image:alt', 'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt']) {
+  // /sample is not indexed, so it keeps the short description; only the preview has to match.
+  for (const key of ['og:title', 'og:description', 'og:image', 'og:image:type', 'og:image:width', 'og:image:height', 'og:image:alt', 'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt']) {
     assert.equal(sampleMetadata[key], metadata[key], `${key} differs between the homepage and /sample`);
   }
 });
