@@ -125,6 +125,6 @@ The owner asked for the site to be found as a crypto agency in search engines an
 - `public/llms.txt` describes the company and services for AI tools, and `sitemap.xml` carries `lastmod`; update that date when the page's content changes.
 - `checks/seo.test.mjs` covers all of the above; `checks/sharing.test.mjs` now checks the link preview separately from the search title.
 
-Naver Search Advisor: the owner registered the site with their Naver account on 2026-12-12, and the ownership tag (`naver-site-verification`) sits in the `<head>` under the canonical link. Naver re-reads it, so it stays.
+Naver Search Advisor and Google Search Console: the owner registered the site with their own accounts on 2026-12-12, and the two ownership tags (`naver-site-verification`, `google-site-verification`) sit in the `<head>` under the canonical link. Both services re-read their tag, so they stay.
 
-Not done here, because they need the owner's accounts or a decision: Google Search Console and Bing Webmaster Tools registration; listings and mentions on other sites; a visible FAQ; Korean pages (Korean is switched off); separate pages per service.
+Not done here, because they need the owner's accounts or a decision: Bing Webmaster Tools registration (it can import the site from Google Search Console); listings and mentions on other sites; a visible FAQ; Korean pages (Korean is switched off); separate pages per service.

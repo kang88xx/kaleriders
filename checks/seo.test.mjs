@@ -19,11 +19,17 @@ test('the search title and description say what the company is', () => {
   assert.match(head, /<link rel="canonical" href="https:\/\/kaleriders\.com\/">/);
 });
 
-test('the Naver Search Advisor ownership tag is in the head once', () => {
-  // The owner registered the site with their Naver account on 2026-12-12. Naver re-reads the tag, so removing it drops the site from that console.
-  const tags = [...head.matchAll(/<meta name="naver-site-verification" content="([^"]*)">/g)];
-  assert.equal(tags.length, 1);
-  assert.equal(tags[0][1], 'a65952760f1264cc899e4dc897868a57a4803f3c');
+test('the Naver and Google ownership tags are in the head once each', () => {
+  // The owner registered the site with their Naver and Google accounts on 2026-12-12. Both re-read their tag, so removing one drops the site from that console.
+  const owners = {
+    'naver-site-verification': 'a65952760f1264cc899e4dc897868a57a4803f3c',
+    'google-site-verification': 'L0B4snmifziWy_7F8zRy5cTE5eA_t93Nv4gMhxTnRRQ',
+  };
+  for (const [name, code] of Object.entries(owners)) {
+    const tags = [...head.matchAll(new RegExp(`<meta name="${name}" content="([^"]*)">`, 'g'))];
+    assert.equal(tags.length, 1, `${name} appears ${tags.length} times`);
+    assert.equal(tags[0][1], code);
+  }
 });
 
 test('structured data describes the organisation and the services on the page', () => {
