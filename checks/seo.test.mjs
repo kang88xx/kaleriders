@@ -85,6 +85,12 @@ test('robots.txt, the sitemap and llms.txt point crawlers at the homepage', () =
   for (const word of ['KOL campaigns', 'Telegram', 'Korea Blockchain Week', 'hello@kaleriders.com', 'https://kaleriders.com/']) assert(llms.includes(word), `llms.txt lacks ${word}`);
 });
 
+test('the IndexNow key file holds its own name', () => {
+  // Naver and Bing fetch https://kaleriders.com/<key>.txt to accept a crawl request (owner, 2026-12-19). Removing or renaming it makes them refuse later requests.
+  const key = '6f4f0dd7e211b2e7ce9ab6c4c5a3f1bd';
+  assert.equal(read(`${key}.txt`), key);
+});
+
 test('pages that are not the homepage stay out of search results', () => {
   for (const file of ['sample.html', 'botanical-options.html', 'mixed-botanical-options.html', 'spray-colors.html']) {
     assert.match(read(file), /<meta name="robots" content="noindex/, `${file} would be indexed`);

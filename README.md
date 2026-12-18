@@ -127,4 +127,6 @@ The owner asked for the site to be found as a crypto agency in search engines an
 
 Naver Search Advisor and Google Search Console: the owner registered the site with their own accounts on 2026-12-12, and the two ownership tags (`naver-site-verification`, `google-site-verification`) sit in the `<head>` under the canonical link. Both services re-read their tag, so they stay.
 
+Crawl requests (IndexNow), 2026-12-19: a week after the changes the site was still missing from search results, and the owner asked for the crawl requests to be made for them. `public/6f4f0dd7e211b2e7ce9ab6c4c5a3f1bd.txt` is the IndexNow key file (it holds its own name; the key is public by design). With it, a request to Naver and Bing needs no account: `https://searchadvisor.naver.com/indexnow?url=https://kaleriders.com/&key=<key>` and `https://api.indexnow.org/indexnow?url=https://kaleriders.com/&key=<key>`. Send one again when the page's content changes. Google does not take IndexNow; there the owner submits the sitemap and requests indexing in Search Console.
+
 Not done here, because they need the owner's accounts or a decision: Bing Webmaster Tools registration (it can import the site from Google Search Console); listings and mentions on other sites; a visible FAQ; Korean pages (Korean is switched off); separate pages per service.
